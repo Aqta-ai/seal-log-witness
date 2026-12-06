@@ -1,12 +1,12 @@
 {
-  "last_checked": "2026-12-06T03:55:03Z",
-  "last_size": 7082,
-  "last_root": "7e9e31756d460e2834659942e079eaac63cc0062e0dd80ef47504cf9d9d0de69",
-  "heads_witnessed": 220,
+  "last_checked": "2026-12-06T13:24:34Z",
+  "last_size": 7144,
+  "last_root": "6419c4d49e3564d9f814c81856f83d3c795ba9f1d7e89e18a9891e6ad6867515",
+  "heads_witnessed": 221,
   "changed": true,
   "rekor_index": "witness/rekor-index.json",
-  "rekor_latest_size": 7082,
-  "rekor_latest_log_index": 4274927643,
-  "rekor_latest_search_url": "https://search.sigstore.dev/?logIndex=4274927643",
-  "rekor_entries": 220
+  "rekor_latest_size": 7144,
+  "rekor_latest_log_index": 4280272221,
+  "rekor_latest_search_url": "https://search.sigstore.dev/?logIndex=4280272221",
+  "rekor_entries": 221
 }
