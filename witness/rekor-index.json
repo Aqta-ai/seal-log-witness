@@ -1,8 +1,8 @@
 {
   "v": 1,
   "rekor": "https://rekor.sigstore.dev",
-  "latest_size": 7144,
-  "count": 221,
+  "latest_size": 7194,
+  "count": 222,
   "entries": {
     "223": {
       "head_file": "witness/heads/00000223.json",
@@ -2655,6 +2655,18 @@
       "uuid": "108e9186e8c5677a70584f11e2c3e081ab1de2225636bd931db31b9ba40311e3db05880309637616",
       "proof_in_bundle": "signed_entry_timestamp",
       "search_url": "https://search.sigstore.dev/?logIndex=4280272221"
+    },
+    "7194": {
+      "head_file": "witness/heads/00007194.json",
+      "bundle_file": "witness/heads/00007194.json.sigstore.json",
+      "log_index": 4284292884,
+      "log_id": "c0d23d6ad406973f9559f3ba2d1ca01f84147d8ffc5b8445c224f98b9591801d",
+      "integrated_time": 1796593818,
+      "integrated_at": "2026-12-06T21:50:18Z",
+      "leaf_hash": "8ccbe7dc4c5ec4298d4e269ebee5aa31fbba5c4c0913aba202bf60ce0590ece0",
+      "uuid": "108e9186e8c5677a8ccbe7dc4c5ec4298d4e269ebee5aa31fbba5c4c0913aba202bf60ce0590ece0",
+      "proof_in_bundle": "signed_entry_timestamp",
+      "search_url": "https://search.sigstore.dev/?logIndex=4284292884"
     }
   }
 }
