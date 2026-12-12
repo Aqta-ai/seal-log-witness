@@ -1,8 +1,8 @@
 # seal-log-witness
 
-An hourly record of the signed heads of Aqta's public transparency log for Seal
-receipts and action records, kept outside Aqta's infrastructure, with every new head signed into
-Sigstore's public log by this repository's GitHub Actions identity.
+A public record of the signed heads of Aqta's public transparency log for Seal receipts and
+action records. The witness is scheduled hourly. Aqta runs it on GitHub Actions, and every new head
+it records is signed into Sigstore's public log by this repository's GitHub Actions identity.
 
 A transparency log is only as good as the parties watching it. Aqta publishes a signed head at
 `https://api.aqta.ai/v1/public/transparency/sth` and serves inclusion and consistency proofs.
