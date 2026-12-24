@@ -1,0 +1,39 @@
+{
+  "sth": {
+    "v": 1,
+    "log": "public",
+    "tree_size": 9852,
+    "root_hash": "9fa22f1a6092e72c6c7a777b115069613a1dbefc01006b989fbbeb33e7538521",
+    "timestamp": "2026-12-24T00:17:11Z",
+    "signature": "HW8dUvilmqYSTf925fHBL_g5k2ZuPVr8a0TjlG0x8xIxeY4_Sxo2TvMAmSZtv9UTlhTbeIYhr92valpR-5YbCA",
+    "public_key": "9Y3Eiq6V8QjRDUM5nPqSwKIOPQaoEU4SbagfYFdvWa4",
+    "key_id": "aqta-att-01269bb4b6a7d950",
+    "algorithm": "Ed25519",
+    "signed_over": "aqta-sth-public-v1|<tree_size>|<root_hash bytes>|<timestamp>",
+    "hash": "RFC 6962: leaf = SHA-256(0x00 || entry), node = SHA-256(0x01 || left || right)",
+    "entries": "ATTESTATION-v1 receipts (entry tag 0x00), ACTION-v1 records (entry tag 0x02) and USE-v1 records (entry tag 0x03), one append order",
+    "proof_endpoint": "/v1/public/transparency/proof/{attestation_id, action_id or use_id}",
+    "consistency_endpoint": "/v1/public/transparency/consistency?old_size=N"
+  },
+  "consistency": {
+    "v": 1,
+    "log": "public",
+    "old_size": 9817,
+    "new_size": 9852,
+    "old_root": "f475a6f484fe7da08b9f0804ed6912d117285f10e41649b8656464c2deba853d",
+    "new_root": "9fa22f1a6092e72c6c7a777b115069613a1dbefc01006b989fbbeb33e7538521",
+    "consistency_path": [
+      "3f82c2254c11203e93c39c1391efe908be2f6635fd86dce6291455313a3f3080",
+      "140b6e8cc0eb64b29f36846e07d4f37dc0144439ce71a0d40b57cb1be6df8bfa",
+      "510b66f9980d1789824e0227c48739187dc8f99d39e134954bf2faf4f68fb011",
+      "12cab4ad706b9d447e70049b298de81cc9e6565ca8d146dd4f973f39670a6bbb",
+      "df1520d64d347a3f5561190d93de54f2306fb241087a56408ef59988abaa9597",
+      "fb46fe02e9bedf6dea271c93c65814d8eed65a8ef0774874fb283ed59218423a",
+      "347740fbb1dfd4b06c4d3d3d3846a5ab1a1d5d0e8be46e211c3989cb6c1e57e7",
+      "a5eeadc78c665f1b1ddfacb8f279714c012212923489646de90903ae26232bac",
+      "2f8d7f40fe22ce64517602605b6e522921fa253b86532ed5bfe4083230d8467a",
+      "458fdda3a7b3144db15d0806cdf1040a9f6c56c026b930d75e5ed05231924af2",
+      "737c0aae3f4bfe9dc251af901cdaa935d976344128e908cadbc9bdae9386c0fd"
+    ]
+  }
+}
