@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/images/seal-log-witness-dark.png">
+  <img src="./docs/images/seal-log-witness-light.png" width="100%" alt="Seal log witness. Checks Seal's public log on a schedule and keeps a record of what it finds. Three linked log entries, each with a tick.">
+</picture>
+
 # seal-log-witness
 
 A public record of the signed heads of Aqta's public transparency log for Seal receipts and
