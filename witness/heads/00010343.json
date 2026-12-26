@@ -1,0 +1,38 @@
+{
+  "sth": {
+    "v": 1,
+    "log": "public",
+    "tree_size": 10343,
+    "root_hash": "23d739dff35dfc26966d8631a36c2fb8a8e920f234fe1b77a502d5286839e6e0",
+    "timestamp": "2026-12-26T21:45:42Z",
+    "signature": "eX38z5g5_ie_FWxcSjTUw1VfUjXppvxDYZg-l_J3wH4NczgedDRpnQGHXUxpZy3QkPeoWVlCCkn5yN-Np3CuBw",
+    "public_key": "9Y3Eiq6V8QjRDUM5nPqSwKIOPQaoEU4SbagfYFdvWa4",
+    "key_id": "aqta-att-01269bb4b6a7d950",
+    "algorithm": "Ed25519",
+    "signed_over": "aqta-sth-public-v1|<tree_size>|<root_hash bytes>|<timestamp>",
+    "hash": "RFC 6962: leaf = SHA-256(0x00 || entry), node = SHA-256(0x01 || left || right)",
+    "entries": "ATTESTATION-v1 receipts (entry tag 0x00), ACTION-v1 records (entry tag 0x02) and USE-v1 records (entry tag 0x03), one append order",
+    "proof_endpoint": "/v1/public/transparency/proof/{attestation_id, action_id or use_id}",
+    "consistency_endpoint": "/v1/public/transparency/consistency?old_size=N"
+  },
+  "consistency": {
+    "v": 1,
+    "log": "public",
+    "old_size": 10315,
+    "new_size": 10343,
+    "old_root": "2fde19039e4d1b24dbaf0597d97342f559284f76ebcec5e69e3cc26b90d378d2",
+    "new_root": "23d739dff35dfc26966d8631a36c2fb8a8e920f234fe1b77a502d5286839e6e0",
+    "consistency_path": [
+      "f450ea2c7e86f38400f54b17a3e7fecbaad06870f8f34ba25214372a36b469b8",
+      "bb520cc942f5bd97610dc2208c31fd0eacbb4e98eba36502eb7c554ba40ecd30",
+      "83640100082b42c487f1330698f156dd4fd3120e779dd1facfa263eb2e667334",
+      "15473e57eafac92c5406298ad1cca4603e9a660b14981b978721841feb018f7d",
+      "1380b4ccd73f5bc6e6ffd5bcbe9a57dc6ca0d7abbd0254c3d3ea5ad1da8705ba",
+      "184f40832ecf331080d00ae418b04cc990e72e3a4918c94cbf9032dd8df381b0",
+      "302de312aedea0e38a61c146b90f737cc384c02a685aa9ef52d2e1f69f2fa61a",
+      "770bf7268cfa6e9a0d964bcb3ef995957b526f71b96350e12fb90e487af3ad77",
+      "c336efc11b513266e3c946f4caba1c77115eed065e3638b2e2ddb489c850f999",
+      "737c0aae3f4bfe9dc251af901cdaa935d976344128e908cadbc9bdae9386c0fd"
+    ]
+  }
+}
