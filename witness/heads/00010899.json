@@ -1,0 +1,40 @@
+{
+  "sth": {
+    "v": 1,
+    "log": "public",
+    "tree_size": 10899,
+    "root_hash": "e6c4abeca1d4a1d420ded10a000d0abb6af5365ecdd36fd63e79dc5983727366",
+    "timestamp": "2026-12-30T00:34:56Z",
+    "signature": "Mo0R5Bz8sr4cODsajGDfP6ABR9P2Alk5XgU0YCEMfpU1MDMfMEyynuXKeLIBUMyUh3uf5fp30c03hqBlHHdIBw",
+    "public_key": "9Y3Eiq6V8QjRDUM5nPqSwKIOPQaoEU4SbagfYFdvWa4",
+    "key_id": "aqta-att-01269bb4b6a7d950",
+    "algorithm": "Ed25519",
+    "signed_over": "aqta-sth-public-v1|<tree_size>|<root_hash bytes>|<timestamp>",
+    "hash": "RFC 6962: leaf = SHA-256(0x00 || entry), node = SHA-256(0x01 || left || right)",
+    "entries": "ATTESTATION-v1 receipts (entry tag 0x00), ACTION-v1 records (entry tag 0x02) and USE-v1 records (entry tag 0x03), one append order",
+    "proof_endpoint": "/v1/public/transparency/proof/{attestation_id, action_id or use_id}",
+    "consistency_endpoint": "/v1/public/transparency/consistency?old_size=N"
+  },
+  "consistency": {
+    "v": 1,
+    "log": "public",
+    "old_size": 10857,
+    "new_size": 10899,
+    "old_root": "044733747376bee1faa708351d5012f6c5058ddd495477c0b7c9944cb4576f00",
+    "new_root": "e6c4abeca1d4a1d420ded10a000d0abb6af5365ecdd36fd63e79dc5983727366",
+    "consistency_path": [
+      "b7b80243fcc9282cb6ed6a8c7e2aa953758a09c6891080d8fefc9cc6221fdc61",
+      "c1677365a23450737bb0c3902ffa2704026d873c7622923155b445885cbb0ca3",
+      "4eaa0c0b4c290ec499a78de0c8409c16bb66a68f065021bcc1eadd3269cb4564",
+      "e5733f06d5406be23286c2c1e1c6ab9523ad33474294b8d80b90085e3650f9b5",
+      "d53e181168901c2a3250d8a6aa77c8ffade30650177e4234ac8c12343645d351",
+      "c7297f7cb2690e5605e80a03c6462bde7ab7bf3fa7f1a18e6d2d0d87c0c329ab",
+      "41a6ad47066b2816c5778f8b925d3d64a777025401fe452e2536c459c3dfc637",
+      "8acdeae8669f2ae51c98fc2b7563bb2eb332ac5ab24fd211bda4e98db8b0603d",
+      "b5530c9d96589b144f2c389ce8b56383681c769b78347f6f23bde7897c451273",
+      "6e5d1fdce2569326a9c6fe2f7a2c84d630c7beb7ead0017834b44993e027af70",
+      "c336efc11b513266e3c946f4caba1c77115eed065e3638b2e2ddb489c850f999",
+      "737c0aae3f4bfe9dc251af901cdaa935d976344128e908cadbc9bdae9386c0fd"
+    ]
+  }
+}
