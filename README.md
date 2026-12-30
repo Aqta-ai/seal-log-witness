@@ -1,13 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/images/seal-log-witness-dark.png">
-  <img src="./docs/images/seal-log-witness-light.png" width="100%" alt="Seal log witness. Checks Seal's public log on a schedule and keeps a record of what it finds. Three linked log entries, each with a tick.">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/images/seal-public-history-dark.png">
+  <img src="./docs/images/seal-public-history-light.png" width="100%" alt="Seal public history. Public copies of the log's fingerprints, so nobody can quietly change the past. Three linked log entries, each with a tick.">
 </picture>
 
-# seal-log-witness
+# Seal public history
 
-A public record of the signed heads of Aqta's public transparency log for Seal receipts and
-action records. The witness is scheduled hourly. Aqta runs it on GitHub Actions, and every new head
-it records is signed into Sigstore's public log by this repository's GitHub Actions identity.
+Public copies of the fingerprints of Seal's log, so nobody can quietly change the past, including us.
+The log holds hashes, not payments or customer details. Aqta runs this on GitHub Actions, usually a
+few times a day, and every new head it records is signed into Sigstore's public log by this repository's GitHub Actions identity.
 
 A transparency log is only as good as the parties watching it. Aqta publishes a signed head at
 `https://api.aqta.ai/v1/public/transparency/sth` and serves inclusion and consistency proofs.

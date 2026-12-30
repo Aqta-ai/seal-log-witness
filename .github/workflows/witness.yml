@@ -1,6 +1,6 @@
 name: Witness the Seal public log
 
-# Hourly: fetch the current signed head of Aqta's public transparency log, verify its signature
+# Scheduled (GitHub usually runs it a few times a day): fetch the current signed head of Aqta's public transparency log, verify its signature
 # under the pinned key, prove it consistent with the last head recorded here, append it, and sign
 # the new record into Sigstore's public log with this workflow's GitHub identity. A log that
 # shrinks, forks, or fails its signature makes this job fail loudly and leaves an alert file.
